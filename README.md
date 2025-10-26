@@ -1,8 +1,8 @@
 # React-drag-and-drop :blush:
 
-Homepage: https://github.com/Gurjinder7/react-drag-and-drop#readme  :wave:
+Homepage: https://github.com/Gurjinder7/react-19-drag-and-drop#readme  :wave:
 
-  ** ***<u>Made with and for React 19</u>*** ** :smile:
+  ** ***<u>Made for React 19</u>*** ** :smile:
 ### Features:
 * Drop a file or choose one
 * Set size limits to the files in MBs
@@ -19,8 +19,8 @@ Homepage: https://github.com/Gurjinder7/react-drag-and-drop#readme  :wave:
 ### How to use in your React project
 
 1. Import into the project (where ever you need the feature)
-   1. ```import DragAndDrop from '@gurjinder7/react-drag-and-drop'```
-   2. ```import '@gurjinder7/react-drag-and-drop/src/style.css'```
+   1. ```import DragAndDrop from '@gurjinder7/react-19-drag-and-drop'```
+   2. ```import '@gurjinder7/react-19-drag-and-drop/src/style.css'```
       1. You can import the CSS either in ```App.jsx``` (if you are going to use the component in different components).
       2. You can import the CSS in the component you are importing the widget. 
 2. Format for use in JSX
@@ -80,4 +80,4 @@ Following are some important information about the parameters, also informs abou
 ***Different id and refs is important for multiple instances:*** if you are using more than one instance of the component, otherwise you will experience glitch of file being attached to first instance every time you try to add a file to  any other instance of the component.
 
 #### Report an issues! :cry:
-* Please raise an issue on the package repo at: https://github.com/Gurjinder7/react-drag-and-drop/issues
+* Please raise an issue on the package repo at: https://github.com/Gurjinder7/react-19-drag-and-drop/issues
