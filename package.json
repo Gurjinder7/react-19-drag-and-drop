@@ -1,11 +1,12 @@
 {
-  "name": "@gurjinder7/react-drag-and-drop",
-  "version": "1.1.7",
+  "name": "@gurjinder7/react-19-drag-and-drop",
+  "version": "1.0.0",
   "description": "Reusable and customizable React component to facilitate drag and drop",
   "main": "lib/index.js",
   "scripts": {
     "build": "babel src -d lib",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "docs": "jsdoc -c jsdoc.json"
   },
   "repository": {
     "type": "git",
@@ -30,11 +31,10 @@
     "light-react",
     "customizable",
     "custom-css"
-
   ],
   "peerDependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "author": "Gurjinder Singh",
   "license": "MIT",
@@ -43,8 +43,9 @@
   },
   "homepage": "https://github.com/Gurjinder7/react-drag-and-drop#readme",
   "devDependencies": {
-    "@babel/cli": "^7.26.4",
-    "@babel/preset-env": "^7.26.0",
-    "@babel/preset-react": "^7.26.3"
+    "@babel/cli": "^7.28.3",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "jsdoc": "^4.0.5"
   }
 }

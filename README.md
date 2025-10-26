@@ -2,7 +2,7 @@
 
 Homepage: https://github.com/Gurjinder7/react-drag-and-drop#readme  :wave:
 
-  ** ***<u>made with and for React 18</u>*** ** :smile:
+  ** ***<u>Made with and for React 19</u>*** ** :smile:
 ### Features:
 * Drop a file or choose one
 * Set size limits to the files in MBs
@@ -14,7 +14,7 @@ Homepage: https://github.com/Gurjinder7/react-drag-and-drop#readme  :wave:
 
 ![alt text](image.png)
 ### How to install
-```npm i @gurjinder7/react-drag-and-drop```
+```npm i @gurjinder7/react-19-drag-and-drop```
 
 ### How to use in your React project
 
